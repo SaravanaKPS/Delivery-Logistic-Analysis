@@ -1,0 +1,5 @@
+Font Style -- Arial Black
+Font Size -- basic on chart
+Text Color -- #FFFFFF -White
+Title Color-- #45D9D9 -Sky Cyan
+Background Color-- #040A31 -Dark Blue
